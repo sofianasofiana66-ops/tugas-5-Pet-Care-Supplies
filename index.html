@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>PawLuxury</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <i class="fas fa-paw"></i> PawLuxury
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <span class="hero-tag">Premium Pet Care</span>
+            <h1>For the <span class="accent">Loyal Companion</span> You Love</h1>
+            <p>Luxury grooming, organic treats, and elegant accessories — because your dog deserves nothing but the finest.</p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn-primary">Explore Services</a>
+                <a href="#products" class="btn-outline">Shop Collection <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="asset/ChatGPT_Image_26_Apr_2026__18.14.14-removebg-preview.png" alt="Elegant Golden Retriever">
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Our Services</span>
+                <h2>Tail-Wagging <span class="accent">Experiences</span></h2>
+                <p>Pamper your pup with our signature care packages designed for comfort and joy.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-spa"></i></div>
+                    <h3>Spa & Grooming</h3>
+                    <p>Hydro-massage, aromatherapy, and breed-specific haircuts.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-dog"></i></div>
+                    <h3>Luxury Boarding</h3>
+                    <p>Private suites with cozy beds & 24/7 playcare.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-heartbeat"></i></div>
+                    <h3>Vet Consultation</h3>
+                    <p>On-site wellness check & personalized nutrition plans.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-paw"></i></div>
+                    <h3>Training Elite</h3>
+                    <p>Positive reinforcement with certified trainers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Boutique Collection</span>
+                <h2>Elegant <span class="accent">Supplies</span> for Every Pup</h2>
+                <p>Handpicked accessories, organic treats, and designer essentials.</p>
+            </div>
+            <div class="products-slider" id="productsSlider">
+            </div>
+            <div class="slider-controls">
+                <button id="prevBtn" class="slider-btn"><i class="fas fa-chevron-left"></i></button>
+                <button id="nextBtn" class="slider-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Happy Tails</span>
+                <h2>What Pet Parents <span class="accent">Say</span></h2>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-left quote-icon"></i>
+                    <p>"PawLuxury transformed my anxious rescue into a confident, happy dog. The grooming is impeccable!"</p>
+                    <div class="client">
+                        <img src="asset/download (8).jpg" alt="Client">
+                        <div>
+                            <h4>Amanda Chen</h4>
+                            <span>Mom to Bailey, Golden Retriever</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-left quote-icon"></i>
+                    <p>"The organic treats and luxury bed are a game-changer. My dachshund sleeps like a king."</p>
+                    <div class="client">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client">
+                        <div>
+                            <h4>Marcus Lee</h4>
+                            <span>Dad to Oscar, Dachshund</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-left quote-icon"></i>
+                    <p>"The boarding service gave me peace of mind during vacation. Daily photo updates and cuddles!"</p>
+                    <div class="client">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Client">
+                        <div>
+                            <h4>Sophia Rodriguez</h4>
+                            <span>Mom to Luna, Husky</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-card">
+                <div class="contact-info">
+                    <h3>Let's Spoil Your Pup</h3>
+                    <p>Sign up for exclusive offers, grooming tips, and new arrivals.</p>
+                    <form id="newsletterForm">
+                        <input type="email" placeholder="Your elegant email" id="newsEmail" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i> Subscribe</button>
+                    </form>
+                    <p class="small-note">No spam, just paw-some updates.</p>
+                </div>
+                <div class="contact-decoration">
+                    <i class="fas fa-bone"></i>
+                    <i class="fas fa-paw"></i>
+                    <i class="fas fa-heart"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-paw"></i> PawLuxury
+                <p>Elegant pet care for discerning dog lovers.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">About Us</a>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Instagram</a>
+            </div>
+            <div class="footer-social">
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-facebook-f"></i>
+                <i class="fab fa-pinterest-p"></i>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 PawLuxury — Crafted with <i class="fas fa-heart"></i> for dogs & elegance.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
